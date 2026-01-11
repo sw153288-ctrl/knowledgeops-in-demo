@@ -1,3 +1,3 @@
 # knowledgeops-in-demo
 
-Hello World 
+nano MVP for Knowledge OPS ins demo
